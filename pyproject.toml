@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "getgems-mint-cli"
+version = "0.1.0"
+description = "Batch mint NFTs with Getgems Minting API"
+requires-python = ">=3.11"
+
+[project.scripts]
+getgems-mint = "getgems_mint.cli:main"
